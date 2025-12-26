@@ -1,0 +1,20 @@
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Env / secrets
+.env
+.env.*
+
+# Dependencies / builds (just in case)
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+
