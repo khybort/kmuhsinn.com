@@ -9,9 +9,29 @@
 	<!--- basic page needs
    ================================================== -->
 	<meta charset="utf-8">
-	<title>Resume</title>
-	<meta name="description" content="Resume of Muhsin Kılıç">
-	<meta name="author" content="Muhsin KILIÇ">
+	<title>Muhsin Kılıç | Software Engineer</title>
+	<meta name="description"
+		content="Muhsin Kılıç — Software Engineer (Full Stack / Backend). Go, Python, React, TypeScript, Docker, Kubernetes, Kafka, Redis, PostgreSQL, ClickHouse.">
+	<meta name="author" content="Muhsin Kılıç">
+	<meta name="theme-color" content="#151515">
+
+	<link rel="canonical" href="https://kmuhsinn.com/">
+
+	<!-- Open Graph / Twitter -->
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Muhsin Kılıç | Software Engineer">
+	<meta property="og:description"
+		content="Software Engineer (Full Stack / Backend). Go, Python, React, TypeScript, Docker, Kubernetes, Kafka, Redis, PostgreSQL, ClickHouse.">
+	<meta property="og:url" content="https://kmuhsinn.com/">
+	<meta property="og:image" content="https://kmuhsinn.com/images/og-image.jpg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Muhsin Kılıç — Software Engineer">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Muhsin Kılıç | Software Engineer">
+	<meta name="twitter:description"
+		content="Software Engineer (Full Stack / Backend). Go, Python, React, TypeScript, Docker, Kubernetes, Kafka, Redis, PostgreSQL, ClickHouse.">
+	<meta name="twitter:image" content="https://kmuhsinn.com/images/og-image.jpg">
 
 	<!-- mobile specific metas
    ================================================== -->
@@ -22,8 +42,11 @@
 	<link rel="stylesheet" href="css/base.css">
 	<link rel="stylesheet" href="css/main.css">
 	<link rel="stylesheet" href="css/vendor.css">
+	<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
 		integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/v4-shims.min.css"
 		crossorigin="anonymous" referrerpolicy="no-referrer" />
 
 	<!-- script
@@ -33,11 +56,48 @@
 
 	<!-- favicons
 	================================================== -->
+	<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 	<link rel="icon" type="image/png" href="favicon.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+	<!-- structured data (JSON-LD)
+	================================================== -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Muhsin Kılıç",
+		"url": "https://kmuhsinn.com/",
+		"image": "https://kmuhsinn.com/images/profile-pic.jpg",
+		"jobTitle": "Software Engineer",
+		"email": "mailto:kmuhsinn@gmail.com",
+		"telephone": "+905377812189",
+		"address": {
+			"@type": "PostalAddress",
+			"addressLocality": "Ankara",
+			"addressCountry": "TR"
+		},
+		"alumniOf": {
+			"@type": "CollegeOrUniversity",
+			"name": "Gazi University"
+		},
+		"sameAs": [
+			"https://www.linkedin.com/in/kmuhsin/",
+			"https://github.com/khybort"
+		],
+		"knowsAbout": [
+			"Go", "Python", "React", "TypeScript", "Docker", "Kubernetes",
+			"Kafka", "Redis", "PostgreSQL", "ClickHouse", "System Design",
+			"Microservices", "Real-Time Systems"
+		]
+	}
+	</script>
 
 </head>
 
 <body id="top">
+	<a class="skip-link" href="#about">Skip to content</a>
 
 	<!-- header 
    ================================================== -->
@@ -45,13 +105,16 @@
 		<div class="row">
 
 			<div class="top-bar">
-				<a class="menu-toggle" href="#"><span>Menu</span></a>
+				<button class="menu-toggle" type="button" aria-controls="main-nav-wrap" aria-expanded="false">
+					<span>Menu</span>
+				</button>
 
 				<nav id="main-nav-wrap">
 					<ul class="main-navigation">
 						<li class="current"><a class="smoothscroll" href="#intro" title="">Home</a></li>
 						<li><a class="smoothscroll" href="#about" title="">About</a></li>
 						<li><a class="smoothscroll" href="#resume" title="">Resume</a></li>
+						<li><a class="smoothscroll" href="#contact" title="">Contact</a></li>
 					</ul>
 				</nav>
 			</div> <!-- /top-bar -->
@@ -74,9 +137,9 @@
 					<h1>Muhsin KILIÇ</h1>
 
 					<p class="intro-position">
-						Software Engineer
-						<span>Full Stack Developer</span>
-						Back-End Engineer
+						<span>Software Engineer</span>
+						<span>Fullstack Developer</span>
+						<span>Engineering Team Lead</span>
 					</p>
 
 					<a class="button stroke smoothscroll" href="#about" title="">More About Me</a>
@@ -87,14 +150,15 @@
 		</div> <!-- /intro-content -->
 
 		<ul class="intro-social">
-			<li><a href="https://www.linkedin.com/in/kmuhsin/"><i class="fa-brands fa-linkedin fa-custom-size"></i></a>
+			<li><a href="https://www.linkedin.com/in/kmuhsin/" aria-label="LinkedIn profile"><i
+						class="fa-brands fa-linkedin fa-custom-size"></i></a>
 			</li>
-			<li><a href="https://github.com/khybort"><i class="fa-brands fa-github fa-custom-size"></i></a></li>
-			<li><a href="https://www.medium.com/@kmuhsinn"><i class="fa-brands fa-medium fa-custom-size"></i></a></li>
-			<li><a href="MuhsinResume.pdf"><i class="fa-solid fa-file-pdf fa-custom-size"></i></a></li>
-			<li><a href="https://mailhide.io/e/6QemFNRB"><i class="fa fa-envelope fa-custom-size"></i></a></li>
-			<li><a href="https://www.facebook.com/bypass20/"><i class="fa-brands fa-facebook fa-custom-size"></i></a>
-			</li>
+			<li><a href="https://github.com/khybort" aria-label="GitHub profile"><i
+						class="fa-brands fa-github fa-custom-size"></i></a></li>
+			<li><a href="MuhsinResume.pdf" aria-label="Download resume PDF"><i
+						class="fa-solid fa-file-pdf fa-custom-size"></i></a></li>
+			<li><a href="mailto:kmuhsinn@gmail.com" aria-label="Email"><i
+						class="fa fa-envelope fa-custom-size"></i></a></li>
 		</ul> <!-- /intro-social -->
 
 	</section> <!-- /intro -->
@@ -112,9 +176,10 @@
 
 				<div class="intro-info">
 
-					<img src="images/profile-pic.jpg" alt="Profile Picture">
+					<img src="images/profile-pic.jpg" alt="Profile picture" loading="lazy" decoding="async">
 
-					<p class="lead"></p>
+					<p class="lead">I build scalable, high-performance products—end to end—across backend systems and modern web
+						frontends.</p>
 				</div>
 
 			</div>
@@ -125,23 +190,13 @@
 			<div class="col-six tab-full">
 
 				<h3>Profile</h3>
-				<p>Hi, I'm Muhsin, I am Software
-					Engineer. As much as I could, I
-					tried to gain experience in
-					many fields throughout the
-					undergraduate process. I aim
-					to add innovation and
-					convenience to humanity with
-					the projects I do.</p>
+				<p>Software Engineer building and optimizing real-time platforms, analytics-heavy products, and scalable backend
+					systems with strong focus on performance and reliability.</p>
 
 				<ul class="info-list">
 					<li>
 						<strong>Fullname:</strong>
 						<span>Muhsin Kılıç</span>
-					</li>
-					<li>
-						<strong>Birth Date:</strong>
-						<span>June 10, 1998</span>
 					</li>
 					<li>
 						<strong>Job:</strong>
@@ -154,6 +209,10 @@
 					<li>
 						<strong>Email:</strong>
 						<span>kmuhsinn@gmail.com</span>
+					</li>
+					<li>
+						<strong>Phone:</strong>
+						<span>+90 537 781 2189</span>
 					</li>
 
 				</ul> <!-- /info-list -->
@@ -168,27 +227,27 @@
 				<ul class="skill-bars">
 					<li>
 						<div class="progress percent90"><span>90%</span></div>
-						<strong>Python</strong>
+						<strong>Go</strong>
 					</li>
 					<li>
 						<div class="progress percent90"><span>90%</span></div>
+						<strong>Python</strong>
+					</li>
+					<li>
+						<div class="progress percent85"><span>85%</span></div>
 						<strong>React</strong>
 					</li>
 					<li>
 						<div class="progress percent85"><span>85%</span></div>
-						<strong>Typescript</strong>
+						<strong>TypeScript</strong>
 					</li>
 					<li>
-						<div class="progress percent85"><span>85%</span></div>
-						<strong>Javascript</strong>
+						<div class="progress percent80"><span>80%</span></div>
+						<strong>Docker & Kubernetes</strong>
 					</li>
 					<li>
-						<div class="progress percent85"><span>60%</span></div>
-						<strong>Java</strong>
-					</li>
-					<li>
-						<div class="progress percent70"><span>60%</span></div>
-						<strong>C++</strong>
+						<div class="progress percent80"><span>80%</span></div>
+						<strong>Kafka, Redis, PostgreSQL, ClickHouse</strong>
 					</li>
 
 				</ul> <!-- /skill-bars -->
@@ -204,21 +263,18 @@
    ================================================== -->
 	<section id="resume" class="grey-section">
 
-
-		</div> <!-- /section-intro-->
-
 		<div class="row resume-timeline">
 
 			<div class="col-twelve resume-header">
 
-				<h1>Work Experience</h2>
+				<h2>Work Experience</h2>
 
 			</div> <!-- /resume-header -->
 
 			<div class="col-twelve">
 
 				<div class="timeline-wrap">
-					
+
 					<div class="timeline-block">
 
 						<div class="timeline-ico">
@@ -226,39 +282,18 @@
 						</div>
 
 						<div class="timeline-header">
-							<h3> Full Stack Developer </h3>
-							<p>October 2024 - Present</p>
+							<h3>Full Stack Engineer</h3>
+							<p>February 2026 - Present</p>
 						</div>
 
 						<div class="timeline-content">
-							<h4> <a href="https://github.com/khybort" target="_blank">Freelance</a></h4>
-							<p>
-								<a href="https://github.com/khybort" target="_blank">Freelance Projects</a> (NodeJS, NestJS, React, Python, FastAPI, Django, Docker, Redis, 
-								Celery, PostgreSQL, MongoDB, Typescript, RabbitMQ, TCP)
-							</p>
-							
-						</div>
-
-					</div> <!-- /timeline-block -->
-					<div class="timeline-block">
-
-						<div class="timeline-ico">
-							<i class="fa fa-briefcase"></i>
-						</div>
-
-						<div class="timeline-header">
-							<h3> Backend Developer </h3>
-							<p>June 2024 - October 2024</p>
-						</div>
-
-						<div class="timeline-content">
-							<h4> <a href="https://evreka.co/" target="_blank">Evreka</a></h4>
-							<p>
-								<a href="https://evreka.co/evreka360/" target="_blank">Evreka360 Web Platform</a> (Python, FastAPI, Django, Graylog, Docker, Redis, 
-								Celery, PostgreSQL, MongoDB, Sentry, Prometheus, Grafana, New Relic, Cypress, 
-								Typescript, Jenkins, Jira, Slack, AWS, RabbitMQ, TCP)
-							</p>
-							
+							<h4><a href="https://efsora.com/" target="_blank" rel="noopener noreferrer">Efsora</a> — İzmir, TR</h4>
+							<ul>
+								<li>Building AI-native full-stack products across a diverse range of projects, embedding LLMs and AI-driven workflows end to end.</li>
+								<li>Designing and shipping features from backend services to modern web frontends, with AI integrated throughout the development process.</li>
+								<li>Prototyping and delivering rapidly across multiple domains using an AI-first engineering approach.</li>
+							</ul>
+							<p><strong>Tech:</strong> AI-Native Development, LLMs, Go, Python, React, TypeScript, Docker, Kubernetes, PostgreSQL, System Design</p>
 						</div>
 
 					</div> <!-- /timeline-block -->
@@ -270,15 +305,68 @@
 						</div>
 
 						<div class="timeline-header">
-							<h3> Full Stack Developer </h3>
-							<p>March 2023 - May 2024</p>
+							<h3>Fullstack Developer</h3>
+							<p>May 2025 - January 2026</p>
 						</div>
 
 						<div class="timeline-content">
-							<h4> <a href="https://www.popleads.com/" target="_blank">Popleads </a> - <a href="https://imperum.io/" target="_blank">Imperum </a></h4>
-							<p> <a href="https://imperum.io/#impsoar" target="_blank">SOAR Cyber Security Web App </a>(Python, React, FastAPI, GraphQL, Elastic Search, Docker, Redis,
-								Celery, Mongodb, AsyncIO, SOLID, System Design, OpenAPI App
-								Generate, DFIR App)</p>
+							<h4><a href="https://gowit.com/" target="_blank" rel="noopener noreferrer">Gowit Technology</a> — Ankara, TR</h4>
+							<ul>
+								<li>Developed enterprise-scale digital advertising platform with real-time bidding and multi-channel campaign management.</li>
+								<li>Designed scalable data pipeline processing real-time sales and impression data; computed key advertising metrics (CTR, ROAS, conversion rates) using ClickHouse and Redis.</li>
+								<li>Architected and implemented real-time auction-based advertising system handling high-volume bid requests with sub-100ms latency using Go and Kafka.</li>
+								<li>Built advertiser/retailer dashboard using React and TypeScript for self-service ad creation, placement management, and real-time analytics.</li>
+								<li>Integrated Meta and Google Ads APIs for cross-platform campaign creation and deployment.</li>
+							</ul>
+							<p><strong>Tech:</strong> System Design, Kubernetes, React, Go, Python, Docker, ClickHouse, ScyllaDB, Redis, Kafka, PostgreSQL, TypeScript</p>
+							
+						</div>
+
+					</div> <!-- /timeline-block -->
+					<div class="timeline-block">
+
+						<div class="timeline-ico">
+							<i class="fa fa-briefcase"></i>
+						</div>
+
+						<div class="timeline-header">
+							<h3>Engineering Team Lead</h3>
+							<p>January 2025 - May 2025</p>
+						</div>
+
+						<div class="timeline-content">
+							<h4><a href="https://www.bayraktarsolar.com/" target="_blank" rel="noopener noreferrer">Bayraktar Solar Enerji</a> — Ankara, TR</h4>
+							<ul>
+								<li>Led a 5-person engineering team building a real-time energy management platform for solar power facilities.</li>
+								<li>Managed cross-functional engineers (network, DevOps, security, full-stack), driving rapid iteration and skill growth.</li>
+								<li>Architected real-time data ingestion collecting production/consumption metrics from multiple plants for instantaneous analytics.</li>
+								<li>Developed dynamic pricing engine calculating hourly electricity rates based on real-time market conditions and production forecasts.</li>
+							</ul>
+							<p><strong>Tech:</strong> Team Leadership, System Design, Project Management, Network Architecture, DevOps, Security, PHP, React, Go, Docker, PostgreSQL, MySQL, TypeScript, Python</p>
+							
+						</div>
+
+					</div> <!-- /timeline-block -->
+
+					<div class="timeline-block">
+
+						<div class="timeline-ico">
+							<i class="fa fa-briefcase"></i>
+						</div>
+
+						<div class="timeline-header">
+							<h3>Freelance Software Consultant</h3>
+							<p>October 2024 - December 2024</p>
+						</div>
+
+						<div class="timeline-content">
+							<h4>Freelance — Ankara, TR</h4>
+							<ul>
+								<li>Delivered custom web applications and technical solutions across multiple industries.</li>
+								<li>Built scalable full-stack applications with microservices architecture, RESTful APIs, and real-time features.</li>
+								<li>Implemented error handling, logging, and monitoring to improve reliability and availability.</li>
+							</ul>
+							<p><strong>Tech:</strong> NestJS, React, Go, Docker, PostgreSQL, TypeScript, Express.js, System Design, RESTful APIs, Microservices</p>
 						</div>
 
 					</div>
@@ -290,21 +378,19 @@
 						</div>
 
 						<div class="timeline-header">
-							<h3> Software Engineer </h3>
-							<p>March 2021 - March 2023</p>
+							<h3>Backend Developer</h3>
+							<p>June 2024 - October 2024</p>
 						</div>
 
 						<div class="timeline-content">
-							<h4> <a href="https://titra.com.tr/en" target="_blank">Titra Technology</a> </h4>
-							<p> Liveness Detection and Face Recognition System(Java – Kotlin, Nodejs) <br>
-								Object Detection and Tracking in Aerial Vehicles(Python) <br>
-								UAV Ground Contol Unit, Image Processing Section(Electron, Angularjs, Nodejs, Javascript,
-								Typescript, Python) <br>
-								AI Manager with MR Data Web Panel (preprocess, prediction, train)(Nodejs, Javascript,
-								Python) <br>
-								UAV Mission Computer Software(AsyncIO, gRPC, Python, C++, Protobuf, MAVSDK, MAVLink)
-								<br>
-							</p>
+							<h4><a href="https://evreka.co/" target="_blank" rel="noopener noreferrer">Evreka</a> — Ankara, TR</h4>
+							<ul>
+								<li>Optimized enterprise waste management platform, enhancing core modules and overall performance.</li>
+								<li>Resolved performance bottlenecks across engagement, operations, and asset management modules, improving response times and reliability.</li>
+								<li>Implemented caching with Redis and optimized database queries to reduce API latency.</li>
+								<li>Added new features and improved developer experience through tooling and process suggestions.</li>
+							</ul>
+							<p><strong>Tech:</strong> Python, FastAPI, Django, Graylog, Docker, Redis, Celery, PostgreSQL, MongoDB, Sentry, Prometheus, Grafana, New Relic, Cypress, TypeScript, Jenkins, AWS, RabbitMQ</p>
 						</div>
 
 					</div> <!-- /timeline-block -->
@@ -316,13 +402,69 @@
 						</div>
 
 						<div class="timeline-header">
-							<h3>Mobile Application Engineering Intern</h3>
-							<p>February 2021 - March 2021</p>
+							<h3>Software Engineer</h3>
+							<p>April 2023 - May 2024</p>
 						</div>
 
 						<div class="timeline-content">
-							<h4><a href="https://www.basarsoft.com.tr/" target="_blank">Başarsoft</a></h4>
-							<p>Kotlin - Java Mobile Application Development</p>
+							<h4><a href="https://www.popleads.com/" target="_blank" rel="noopener noreferrer">Popleads</a> — <a href="https://imperum.io/" target="_blank" rel="noopener noreferrer">Imperum</a> — Amsterdam, NL</h4>
+							<ul>
+								<li>Developed SOAR platform enabling automated security incident detection, analysis, and response workflows.</li>
+								<li>Built OpenAPI application generator that creates fully functional APIs from Swagger docs, reducing API development time by ~80%.</li>
+								<li>Integrated Velociraptor DFIR module for endpoint monitoring, remote script execution, and forensic analysis via gRPC.</li>
+								<li>Implemented automated agent deployment/management across Windows, Linux, and macOS.</li>
+								<li>Designed microservices architecture for high-volume security event processing using FastAPI, Elasticsearch, and async task queues.</li>
+							</ul>
+							<p><strong>Tech:</strong> React, GraphQL, Python, FastAPI, Elasticsearch, Docker, Redis, Celery, MongoDB, ELK, Prometheus, Grafana, AsyncIO, SOLID, TDD, System Design, Availability, Web Performance</p>
+						</div>
+
+					</div> <!-- /timeline-block -->
+
+					<div class="timeline-block">
+
+						<div class="timeline-ico">
+							<i class="fa fa-briefcase"></i>
+						</div>
+
+						<div class="timeline-header">
+							<h3>Software Engineer</h3>
+							<p>September 2021 - March 2023</p>
+						</div>
+
+						<div class="timeline-content">
+							<h4><a href="https://titra.com.tr/en" target="_blank" rel="noopener noreferrer">Titra Technology</a> — Ankara, TR</h4>
+							<ul>
+								<li>Architected real-time UAV control system integrating computer vision/deep learning on edge devices (Raspberry Pi, Jetson Nano) for autonomous object detection and tracking.</li>
+								<li>Implemented bidirectional UAV ↔ ground station streaming enabling live tracking feedback and autopilot adjustments via MAVLink.</li>
+								<li>Designed embedded signal routing system distributing telemetry and commands with sub-50ms latency.</li>
+								<li>Built MLOps platform for automated preprocessing, training pipelines, experiment tracking, versioning, and dashboards.</li>
+								<li>Created web-based MRI visualization (sagittal/coronal/axial/3D) using Canvas API.</li>
+							</ul>
+							<p><strong>Tech:</strong> TypeScript, JavaScript, Electron, AngularJS, Python, C++, gRPC, AsyncIO, MAVSDK, MAVLink, Jenkins, Canvas, AWS, Computer Vision, Deep Learning, Edge Computing</p>
+						</div>
+
+					</div> <!-- /timeline-block -->
+
+					<div class="timeline-block">
+
+						<div class="timeline-ico">
+							<i class="fa fa-briefcase"></i>
+						</div>
+
+						<div class="timeline-header">
+							<h3>Mobile Application Developer</h3>
+							<p>March 2021 - September 2021</p>
+						</div>
+
+						<div class="timeline-content">
+							<h4><a href="https://titra.com.tr/en" target="_blank" rel="noopener noreferrer">Titra Technology</a> — Ankara, TR</h4>
+							<ul>
+								<li>Built biometric authentication mobile apps with AI-powered liveness detection and face recognition.</li>
+								<li>Engineered data collection mobile app supporting 50+ concurrent users for training liveness/face recognition models.</li>
+								<li>Developed turnstile access control app achieving 99% accuracy in real-time face recognition and liveness detection.</li>
+								<li>Built admin web platform for user management, access control, monitoring, and analytics dashboards.</li>
+							</ul>
+							<p><strong>Tech:</strong> Kotlin, Java, Node.js, MongoDB, EJS, Pug, CNNs, Mobile AI Integration, System Design</p>
 						</div>
 
 					</div> <!-- /timeline-block -->
@@ -357,8 +499,9 @@
 						</div>
 
 						<div class="timeline-content">
-							<h4><a href="https://gazi.edu.tr/" target="_blank">Gazi University</a></h4>
-							<p> Computer Engineering, 2.95 GPA</p>
+							<h4><a href="https://gazi.edu.tr/" target="_blank" rel="noopener noreferrer">Gazi
+									University</a></h4>
+							<p>B.S. in Computer Engineering</p>
 						</div>
 
 					</div> <!-- /timeline-block -->
@@ -370,7 +513,6 @@
 		</div> <!-- /resume-timeline -->
 
 	</section> <!-- /features -->
-
 
 	<section id="backend-structure">
 
@@ -399,11 +541,10 @@
 
 					<div class="service-content">
 
-						<h3>Java & Kotlin Development</h3>
+						<h3>Go for High-Throughput Backends</h3>
 
-						<p class="desc">Building mobile applications with Java and Kotlin, ensuring a solid foundation
-							for your backend system. I bring proficiency in mobile application development for a
-							seamless user experience.</p>
+						<p class="desc">Designing and implementing low-latency services in Go—optimized for high-volume
+							workloads, real-time systems, and predictable performance.</p>
 
 					</div>
 
@@ -412,15 +553,14 @@
 				<!-- Service 2 -->
 				<div class="service">
 
-					<span class="icon"><i class="icon-node"></i></span>
+					<span class="icon"><i class="icon-code"></i></span>
 
 					<div class="service-content">
 
-						<h3>Node.js Expertise</h3>
+						<h3>Real-Time Systems & Event Streaming</h3>
 
-						<p class="desc">Harnessing the power of Node.js for efficient and scalable backend solutions. I
-							utilize Node.js to build fast, lightweight, and scalable network applications, ensuring
-							optimal performance.</p>
+						<p class="desc">Building event-driven architectures with Kafka and streaming patterns for
+							auctions, real-time analytics, and sub-second product experiences.</p>
 
 					</div>
 
@@ -429,15 +569,14 @@
 				<!-- Service 3 -->
 				<div class="service">
 
-					<span class="icon"><i class="icon-python"></i></span>
+					<span class="icon"><i class="icon-database"></i></span>
 
 					<div class="service-content">
 
-						<h3>Python Backend Development</h3>
+						<h3>Data Pipelines & Analytics</h3>
 
-						<p class="desc">Bringing the versatility of Python to your backend architecture. I specialize in
-							utilizing Python for tasks ranging from face recognition to cyber security applications,
-							ensuring robust backend functionality.</p>
+						<p class="desc">Processing real-time impression/sales data and computing key metrics (CTR,
+							ROAS, conversion rates) using ClickHouse + Redis and efficient data models.</p>
 
 					</div>
 
@@ -446,15 +585,14 @@
 				<!-- Service 4 -->
 				<div class="service">
 
-					<span class="icon"><i class="icon-database"></i></span>
+					<span class="icon"><i class="icon-python"></i></span>
 
 					<div class="service-content">
 
-						<h3>Database Management</h3>
+						<h3>Python APIs & Async Workloads</h3>
 
-						<p class="desc">Implementing effective database management to store and retrieve data
-							seamlessly. I work with databases like MongoDB, Elastic Search, and Redis to ensure data
-							integrity and efficient access.</p>
+						<p class="desc">Building robust backend APIs with Python (FastAPI/Django), async task queues, and
+							performance-focused service design for enterprise platforms.</p>
 
 					</div>
 
@@ -463,15 +601,78 @@
 				<!-- Service 5 -->
 				<div class="service">
 
+					<span class="icon"><i class="icon-node"></i></span>
+
+					<div class="service-content">
+
+						<h3>Frontend Dashboards (React + TypeScript)</h3>
+
+						<p class="desc">Building modern dashboards for self-service workflows and real-time analytics—
+							clean UI, production-ready TypeScript, and performance-minded frontends.</p>
+
+					</div>
+
+				</div> <!-- /service -->
+
+				<!-- Service 6 -->
+				<div class="service">
+
 					<span class="icon"><i class="icon-docker"></i></span>
 
 					<div class="service-content">
 
-						<h3>Containerization with Docker</h3>
+						<h3>Cloud-Native Delivery (Docker + Kubernetes)</h3>
 
-						<p class="desc">Utilizing Docker for containerization, ensuring consistent and reproducible
-							deployments. I implement containerization to simplify deployment processes, enhance
-							scalability, and improve application consistency.</p>
+						<p class="desc">Containerizing services and deploying to Kubernetes with practical patterns for
+							scalability, reliability, and repeatable environments.</p>
+
+					</div>
+
+				</div> <!-- /service -->
+
+				<!-- Service 7 -->
+				<div class="service">
+
+					<span class="icon"><i class="icon-code"></i></span>
+
+					<div class="service-content">
+
+						<h3>Microservices & REST APIs</h3>
+
+						<p class="desc">Designing microservices and clean REST APIs with strong attention to system
+							design, maintainability, and developer experience.</p>
+
+					</div>
+
+				</div> <!-- /service -->
+
+				<!-- Service 8 -->
+				<div class="service">
+
+					<span class="icon"><i class="icon-database"></i></span>
+
+					<div class="service-content">
+
+						<h3>Observability & Reliability</h3>
+
+						<p class="desc">Implementing logging, monitoring, and alerting to keep systems healthy—fast
+							incident response with metrics and error reporting.</p>
+
+					</div>
+
+				</div> <!-- /service -->
+
+				<!-- Service 9 -->
+				<div class="service">
+
+					<span class="icon"><i class="icon-python"></i></span>
+
+					<div class="service-content">
+
+						<h3>Security Automation & Incident Response</h3>
+
+						<p class="desc">Building automation-heavy security workflows (SOAR/DFIR-style) and scalable event
+							processing with Python and search systems.</p>
 
 					</div>
 
@@ -597,7 +798,7 @@
 
 	<!-- contact
    ================================================== -->
-	<!-- <section id="contact">
+	<section id="contact">
 
 		<div class="row section-intro">
    		<div class="col-twelve">
@@ -605,12 +806,12 @@
    			<h5>Contact</h5>
    			<h1>I'd Love To Hear From You.</h1>
 
-   			<p class="lead">Lorem ipsum Do commodo in proident enim in dolor cupidatat adipisicing dolore officia nisi aliqua incididunt Ut veniam lorem ipsum Consectetur ut in in eu do.</p>
+   			<p class="lead">If you'd like to collaborate or discuss an opportunity, feel free to reach out.</p>
 
    		</div> 
    	</div> 
 
-   	<div class="row contact-form">
+   	<!-- <div class="row contact-form">
 
    		<div class="col-twelve">
 
@@ -713,12 +914,14 @@
 			<div class="col-six tab-full pull-right social">
 
 				<ul class="footer-social">
-					<li><a href="https://www.linkedin.com/in/kmuhsin/"><i class="fa-brands fa-linkedin"></i></a></li>
-					<li><a href="https://github.com/khybort"><i class="fa-brands fa-github"></i></a></li>
-					<li><a href="https://www.medium.com/@khybort"><i class="fa-brands fa-medium"></i></a></li>
-					<li><a href="MuhsinResume.pdf"><i class="fa-solid fa-file-pdf"></i></a></li>
-					<li><a href="https://mailhide.io/e/6QemFNRB"><i class="fa fa-envelope"></i></a></li>
-					<li><a href="https://www.facebook.com/bypass20/"><i class="fa-brands fa-facebook"></i></a></li>
+					<li><a href="https://www.linkedin.com/in/kmuhsin/" aria-label="LinkedIn profile"><i
+								class="fa-brands fa-linkedin"></i></a></li>
+					<li><a href="https://github.com/khybort" aria-label="GitHub profile"><i
+								class="fa-brands fa-github"></i></a></li>
+					<li><a href="MuhsinResume.pdf" aria-label="Download resume PDF"><i
+								class="fa-solid fa-file-pdf"></i></a></li>
+					<li><a href="mailto:kmuhsinn@gmail.com" aria-label="Email"><i
+								class="fa fa-envelope"></i></a></li>
 				</ul>
 
 			</div>
@@ -729,7 +932,8 @@
 					<a class="smoothscroll" title="Back to Top" href="#top"><i class="fa fa-long-arrow-up"></i></a>
 				</div>
 
-			</div> <!-- /row -->
+			</div>
+		</div> <!-- /row -->
 	</footer>
 
 	<div id="preloader">
@@ -738,9 +942,9 @@
 
 	<!-- Java Script
    ================================================== -->
-	<script src="js/jquery-2.1.3.min.js"></script>
-	<script src="js/plugins.js"></script>
-	<script src="js/main.js"></script>
+	<script src="js/jquery-2.1.3.min.js" defer></script>
+	<script src="js/plugins.js" defer></script>
+	<script src="js/main.js" defer></script>
 
 </body>
 

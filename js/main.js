@@ -12,7 +12,7 @@
 	/*---------------------------------------------------- */
 	/* Preloader
 	------------------------------------------------------ */ 
-   $(window).load(function() {
+   $(window).on('load', function() {
 
       // will first fade out the loading animation 
     	$("#loader").fadeOut("slow", function(){
@@ -22,7 +22,7 @@
 
       });       
 
-  	})
+  	});
 
 
   	/*---------------------------------------------------- */
@@ -147,14 +147,18 @@
 		toggleButton.toggleClass('is-clicked');
 		nav.slideToggle();
 
+		// a11y: keep aria-expanded in sync
+		var expanded = toggleButton.hasClass('is-clicked');
+		toggleButton.attr('aria-expanded', expanded ? 'true' : 'false');
+
 	});
 
    // nav items
   	nav.find('li a').on("click", function() {   
 
-   	// update the toggle button 		
-   	toggleButton.toggleClass('is-clicked'); 
-   	// fadeout the navigation panel
+   	// close menu (mobile)
+   	toggleButton.removeClass('is-clicked'); 
+   	toggleButton.attr('aria-expanded', 'false');
    	nav.fadeOut();   		
    	     
   	});
@@ -198,7 +202,7 @@
     	$target = $(target);
 
     	$('html, body').stop().animate({
-       	'scrollTop': $target.offset().top
+       	'scrollTop': $target.offset().top - 60
       }, 800, 'swing', function () {
       	window.location.hash = target;
       });
